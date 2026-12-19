@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.xiaozhang.studio" android:versionCode="1" android:versionName="1.0">
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34"/>
+
+<application android:allowBackup="false" android:usesCleartextTraffic="false" android:hardwareAccelerated="true" android:label="小张创作台" android:icon="@drawable/paper" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<activity android:name=".PaperActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout|uiMode" android:windowSoftInputMode="adjustResize">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+<intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><data android:scheme="content" android:mimeType="application/pdf"/></intent-filter>
+</activity></application></manifest>

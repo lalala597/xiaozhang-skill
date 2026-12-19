@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,"><title>小张的创作台</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="board.css"></head>
+<body class="boardOn">
+<header id="deskHead">
+  <div class="brand"><svg viewBox="0 0 42 42"><path d="M20 38C17 24 26 11 37 4Q40 26 21 27M20 36Q16 15 4 12Q1 32 20 32" fill="#257565"/><path d="M21 13Q9 12 14 2Q25 3 21 13" fill="#e78a54"/></svg>小张的创作台</div>
+  <div class="range"><button data-a="back" aria-label="往前五天" data-i="left"></button><button data-a="date" id="dates">最近五天</button><button data-a="forward" aria-label="往后五天" data-i="right"></button></div>
+  <nav><button data-a="board" class="pale">画板</button><button id="switch" data-a="overview">全部画面</button><button data-a="find" title="查原话" aria-label="查原话" data-i="search"></button><button data-a="refresh" title="读入最新对话" aria-label="读入最新对话" data-i="refresh"></button><button data-a="shelf" class="outline labeled" data-i="folder">我的稿子</button></nav>
+</header>
+<div id="canvasRoot"></div><main>
+ <section id="map" aria-label="五天全景">
+  <div id="plane"></div>
+ </section>
+ <section id="player"></section>
+ <section id="tray"></section>
+</main>
+<dialog id="modal"></dialog><dialog id="detail"></dialog><dialog id="edit"></dialog><dialog id="aux"></dialog>
+<div id="notice" role="status"></div>
+<script src="ink.js"></script><script src="desk.js"></script>
+<script type="module" src="board.js"></script></body></html>
