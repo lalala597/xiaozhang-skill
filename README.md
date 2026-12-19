@@ -2,7 +2,7 @@
 
 把昨天跟 AI 聊过的话、今天读到的一段文字，放到同一张无限画板上。自己挪卡片、画线、写下关系，再看着图写文章。
 
-**[下载电脑版 ZIP](https://raw.githubusercontent.com/lalala597/xiaozhang-skill/studio/downloads/Xiaozhang-Studio.zip)**　·　**[下载安卓平板 APK](https://raw.githubusercontent.com/lalala597/xiaozhang-skill/studio/downloads/Xiaozhang-Studio.apk)**　·　[校验值](downloads/SHA256SUMS)
+**[下载电脑版 ZIP · 1.0.1](https://raw.githubusercontent.com/lalala597/xiaozhang-skill/studio/downloads/Xiaozhang-Studio.zip?v=1.0.1)**　·　**[下载安卓平板 APK · 1.0.1](https://raw.githubusercontent.com/lalala597/xiaozhang-skill/studio/downloads/Xiaozhang-Studio.apk?v=1.0.1)**　·　[校验值](downloads/SHA256SUMS)
 
 ![在画板上整理思路](preview.jpg)
 

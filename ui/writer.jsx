@@ -118,14 +118,14 @@ export function WritePanel({boardId,boardTitle,draftsApi,chosen,onClose,onKeepCa
 
  const persistCursor=useCallback((overrideId,keepOpen)=>{
   const el=bodyRef.current
-  const curId=overrideId!==undefined?overrideId:docId
+  const curId=overrideId!==undefined?overrideId:(readWriterState(boardId)?.docId||'')
   if(el){
    selRef.current={start:el.selectionStart??0,end:el.selectionEnd??0,scrollTop:el.scrollTop??0}
   }
   const patch={docId:curId,selStart:selRef.current.start,selEnd:selRef.current.end,scrollTop:selRef.current.scrollTop}
   if(keepOpen!==undefined)patch.open=keepOpen
   saveWriterState(boardId,patch)
- },[boardId,docId])
+ },[boardId])
 
  useEffect(()=>{
   closingRef.current=false

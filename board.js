@@ -21460,7 +21460,7 @@ function e_({ boardId: e, boardTitle: t, draftsApi: n, chosen: r, onClose: i, on
 		s
 	]);
 	let V = (0, b.useCallback)((t, n) => {
-		let r = P.current, i = t === void 0 ? S : t;
+		let r = P.current, i = t === void 0 ? Yg(e)?.docId || "" : t;
 		r && (I.current = {
 			start: r.selectionStart ?? 0,
 			end: r.selectionEnd ?? 0,
@@ -21473,7 +21473,7 @@ function e_({ boardId: e, boardTitle: t, draftsApi: n, chosen: r, onClose: i, on
 			scrollTop: I.current.scrollTop
 		};
 		n !== void 0 && (a.open = n), Xg(e, a);
-	}, [e, S]);
+	}, [e]);
 	(0, b.useEffect)(() => (ee.current = !1, Xg(e, { open: !0 }), () => {
 		V(void 0, ee.current ? !1 : void 0), n?.flush?.();
 	}), [
